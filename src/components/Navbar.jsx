@@ -228,7 +228,9 @@ export default function Navbar() {
                   >
                     <LuMapPin className="mt-0.5 h-4 w-4 shrink-0 text-caramel" />
                     <span>
-                      {business.address.line1}, {business.address.line2}
+                      {business.address.line1}
+                      <br />
+                      {business.address.line2}
                       <br />
                       {business.address.city}, {business.address.country}
                     </span>

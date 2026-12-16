@@ -2,7 +2,7 @@ import { cn } from '../../utils/format'
 
 export default function CategoryFilter({ categories, active, onChange, counts }) {
   return (
-    <div className="flex gap-2 overflow-x-auto pb-1 no-scrollbar" role="group" aria-label="Filter menu by category">
+    <div className="flex gap-2 overflow-x-auto pb-1 no-scrollbar sm:flex-wrap sm:overflow-visible sm:pb-0" role="group" aria-label="Filter menu by category">
       <button
         type="button"
         onClick={() => onChange('all')}

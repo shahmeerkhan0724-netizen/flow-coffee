@@ -57,6 +57,7 @@ export default function Footer() {
               <span className="flex items-center gap-2">
                 <RatingBadge rating={business.ratings.foodpanda.value} light />
                 <span className="uppercase tracking-[0.18em]">Foodpanda</span>
+                <span className="text-cream/35">(500+)</span>
               </span>
             </div>
 

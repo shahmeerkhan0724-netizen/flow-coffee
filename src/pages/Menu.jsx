@@ -17,8 +17,8 @@ export default function Menu() {
   return (
     <PageTransition>
       <PageHero
-        eyebrow="Our Menu"
-        title="Coffee, food & something sweet."
+        eyebrow="The Menu"
+        title="The Flow Menu."
         description="From espresso and slow-bar brews to breakfast, sandwiches and desserts — browse the full menu, filter by category and find your next order."
         image="/images/beans-texture.webp"
         imageAlt="Freshly roasted coffee beans"

@@ -32,7 +32,7 @@ export default function GalleryGrid() {
       <div className="container-flow">
         <div className="flex flex-col gap-6 border-b border-espresso/10 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <span className="eyebrow">Inside Flow</span>
+            <span className="eyebrow">A Closer Look</span>
             <h2
               id="gallery-grid-heading"
               className="mt-4 text-[clamp(2rem,3.6vw,2.8rem)] leading-[1.05] tracking-[-0.02em]"

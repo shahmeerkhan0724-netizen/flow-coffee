@@ -139,21 +139,6 @@ export default function MenuExplorer() {
               typical spend is {business.priceRange.short} per person.
             </p>
           </div>
-          <div className="flex flex-wrap gap-3">
-            <Button
-              href={whatsappLink(whatsappMessages.menu)}
-              target="_blank"
-              rel="noopener noreferrer"
-              variant="outlineDark"
-              size="sm"
-            >
-              <FaWhatsapp className="h-4 w-4" />
-              Menu Enquiry
-            </Button>
-            <Button to="/contact#visit" variant="dark" size="sm">
-              Visit Flow
-            </Button>
-          </div>
         </div>
 
         <div className="sticky top-[3.75rem] z-30 -mx-5 border-y border-espresso/10 bg-cream/95 px-5 py-4 backdrop-blur-xl sm:-mx-8 sm:px-8 lg:-mx-12 lg:px-12">

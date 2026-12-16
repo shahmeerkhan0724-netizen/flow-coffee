@@ -125,7 +125,7 @@ export default function Hero() {
             </span>
           </div>
 
-          <div className="ml-auto hidden items-center gap-4 sm:flex">
+          <div className="ml-auto hidden items-center gap-4 pr-14 sm:flex xl:pr-20">
             <span className="text-[0.58rem] uppercase tracking-[0.26em] text-cream/50">Scroll</span>
             <span className="relative h-12 w-px overflow-hidden bg-cream/20" aria-hidden="true">
               <span className="scroll-dot absolute inset-x-0 top-0 h-5 bg-caramel" />
