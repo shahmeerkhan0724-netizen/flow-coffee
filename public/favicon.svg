@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Flow Specialty Coffee">
+  <rect width="64" height="64" rx="14" fill="#2B1D18"/>
+  <circle cx="32" cy="32" r="23" stroke="#F5F0E8" stroke-opacity="0.18" fill="none"/>
+  <path d="M23 19h18M23 19v27M23 31.5h14" stroke="#F5F0E8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M38 42.5c4.2 0 4.6-6.5 8.5-6.5" stroke="#B98554" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="48" cy="35" r="2.1" fill="#B98554"/>
+</svg>
